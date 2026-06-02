@@ -2,13 +2,31 @@
 
 Feed-forward **High Dynamic Range Novel View Synthesis (HDR-NVS)** from **multi-exposure, multi-view LDR images** using a pretrained **LagerNVS** backbone.
 
-This repository contains the project code, experiments, and report materials for the Computational Photography course project:
+**Project:** Feed-Forward HDR Novel View Synthesis with a LagerNVS Backbone
 
-**Feed-Forward HDR Novel View Synthesis with a LagerNVS Backbone**  
-Kuntay Yilmaz, Yigit Kaya Bagci  
-Hacettepe University
+**Authors:** Kuntay Yilmaz, Yigit Kaya Bagci
 
-Repository: https://github.com/KuntayYilmaz/hdr-lagernvs
+**Institution:** Hacettepe University
+
+**Course:** Computational Photography
+
+**Paper:** [View Final Report](https://kuntayyilmaz.github.io/hdr-lagernvs/hdr_lagernvs_final_paper.pdf)
+
+---
+
+## Repository Status
+
+This repository is currently being organized for public release.
+
+* [x] Final project report
+* [x] Project summary and main findings
+* [ ] Code cleanup and release
+* [ ] Experiment scripts
+* [ ] Configuration files
+* [ ] Evaluation instructions
+* [ ] Example outputs / qualitative results
+
+**TODO:** The implementation code, experiment scripts, and reproducibility instructions will be released after cleanup.
 
 ---
 
@@ -20,12 +38,12 @@ HDR novel view synthesis aims to synthesize novel HDR views, or exposure-control
 
 We use **LagerNVS** as a frozen feed-forward LDR NVS backbone and study how it behaves under HDR-NVS exposure variation. The project evaluates several training-free and lightweight adaptation strategies, including:
 
-- consistent-exposure LagerNVS diagnostics,
-- mixed-exposure and exposure-normalized inputs,
-- NVS-first HDR merging,
-- Robust PU21 / PQ encoded-HDR transport,
-- source-only fitted tone mappers for rendered LDR-OE / LDR-NE evaluation,
-- lightweight LateAdapter diagnostics.
+* consistent-exposure LagerNVS diagnostics,
+* mixed-exposure and exposure-normalized inputs,
+* NVS-first HDR merging,
+* Robust PU21 / PQ encoded-HDR transport,
+* source-only fitted tone mappers for rendered LDR-OE / LDR-NE evaluation,
+* lightweight LateAdapter diagnostics.
 
 ---
 
@@ -38,7 +56,6 @@ Compared with GaussHDR, our feed-forward baselines produce a first HDR predictio
 Overall, LagerNVS is a useful fast baseline and diagnostic backbone for HDR-NVS, but competitive feed-forward HDR-NVS likely requires HDR-aware training, stronger radiometric supervision, or hybrid feed-forward plus refinement methods.
 
 ---
-
 
 ## Acknowledgements
 
